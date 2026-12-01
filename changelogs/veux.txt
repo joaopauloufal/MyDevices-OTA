@@ -1,25 +1,14 @@
-* Evolution X 12.4 Changes: 29/11/2026 - 30/11/2026 *
+* Evolution X 12.4 Changes: 01/12/2026 *
 
-Notable ROM changes 30/11:
+- Improvements rear camera in whatsapp VoIP calls.
+
+Notable ROM changes 01/12:
 ==============================
-Evolver: Drop the custom clock weather toggle
-Evolver: DynamicBar: Add lyrics settings
-Evolver: Use OmniJawsClient library
-Evolver: TrickyStore: Show keybox details for device RKP keyboxes
-Evolver: DynamicBar: Add card style option
-Evolver: Add Blackhole screen off animation [2/2]
-Evolver: TrickyStore: Add keybox details
-release: Enable enable_recents_window_blur
-kernel: Evaluate dtbo find at recipe run time
-Settings: Give lock screen show-viewed toggle a default title
-telephony: RILUtils: Skip empty addresses in data call results
-fsgen: Don't glob for Make-built dtbo images
-extras: fonts: Use google-sans-text as google-sans-flex fallback
-extras: fonts: Update Google Sans
-
-
-Notable ROM changes 29/11:
-==============================
-backuptool: Fix a typo
-clocks: Ship the LMO clocks in the Words plugin package
-Settings: Link OmniJawsClient library
+Settings: Store clipboard auto clear settings in Settings.Secure
+sdk: ConnectionSettings: Only enable data on default subscription
+sdk: Add Android TV shortcut key actions
+LineageSettingsProvider: Notify key URI on delete
+LineageParts: atv: Allow remapping shortcut keys
+manifest: Track vendor/st/opensource/keymaster
+manifest: Fork system/zygote
+config: Build GameSpace, AxSandbox, OmniStyle, OmniJaws

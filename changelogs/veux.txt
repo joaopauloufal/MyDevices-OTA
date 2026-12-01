@@ -1,18 +1,25 @@
-* Evolution X 12.4 Changes: 26/11/2026 - 27/11/2026 *
+* Evolution X 12.4 Changes: 29/11/2026 - 30/11/2026 *
 
-- Fix rear camera in whatsapp VoIP calls
-
-Notable ROM changes 27/11:
+Notable ROM changes 30/11:
 ==============================
-SystemUIGoogle: Keep Now Playing above keyguard indications
-themes: Add the online boot animation catalog
-codec2: vndk: Allow a process to force HIDL bufferpool block pools
+Evolver: Drop the custom clock weather toggle
+Evolver: DynamicBar: Add lyrics settings
+Evolver: Use OmniJawsClient library
+Evolver: TrickyStore: Show keybox details for device RKP keyboxes
+Evolver: DynamicBar: Add card style option
+Evolver: Add Blackhole screen off animation [2/2]
+Evolver: TrickyStore: Add keybox details
+release: Enable enable_recents_window_blur
+kernel: Evaluate dtbo find at recipe run time
+Settings: Give lock screen show-viewed toggle a default title
+telephony: RILUtils: Skip empty addresses in data call results
+fsgen: Don't glob for Make-built dtbo images
+extras: fonts: Use google-sans-text as google-sans-flex fallback
+extras: fonts: Update Google Sans
 
 
-Notable ROM changes 26/11:
+Notable ROM changes 29/11:
 ==============================
-Revert "Evolver: allow disabling ripple effect on unlock [2/2]"
-Evolver: TrickyStore: Add an auto-add switch for new apps
-libcomparetf2: Add the remaining long double comparisons
-Revert "gms-mosey: Lock ExternalSharingService component [1/2]"
-Settings: Guard volume sliders against an empty range
+backuptool: Fix a typo
+clocks: Ship the LMO clocks in the Words plugin package
+Settings: Link OmniJawsClient library

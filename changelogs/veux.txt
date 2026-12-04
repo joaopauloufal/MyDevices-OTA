@@ -1,7 +1,8 @@
-* Evolution X 12.5 Changes: 03/12/2026 *
+* Evolution X 12.5 Changes: 04/12/2026 *
 
 - Patch de segurança do Android (Dezembro de 2026)
 - Adicionado ViperFX
+- Correção de ajuste de cores
 
 Notable ROM changes 03/12:
 ==============================

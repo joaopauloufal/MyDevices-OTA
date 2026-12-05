@@ -1,8 +1,9 @@
 * Evolution X 12.5 Changes: 04/12/2026 *
 
-- Patch de segurança do Android (Dezembro de 2026)
-- Adicionado ViperFX
-- Correção de ajuste de cores
+- Patch de segurança do Android (Dezembro de 2026);
+- Adicionado ViperFX;
+- Correção da tela de cores;
+- Driver KernelSU habilitado por padrão no kernel (usar o gerenciador BakaSU 4.2.0-rc3).
 
 Notable ROM changes 03/12:
 ==============================

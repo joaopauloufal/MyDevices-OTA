@@ -1,11 +1,11 @@
-* Evolution X 12.5 Changes: 04/12/2026 *
+* Evolution X 12.5 Changes: 03/12/2026 - 05/12/2026 *
 
-- Patch de segurança do Android (Dezembro de 2026);
-- Adicionado ViperFX;
-- Correção da tela de cores;
-- Driver KernelSU habilitado por padrão no kernel (usar o gerenciador BakaSU 4.2.0-rc3).
+- Android security patch (December 2026);
+- Added ViperFX;
+- Fixed display color issues;
+- KernelSU driver enabled by default in the kernel (use BakaSU manager 4.2.0-rc3).
 
-Notable ROM changes 03/12:
+Notable ROM changes Evolution X 03/12:
 ==============================
 Evolver: DynamicIsland: Drop the ColorOS style switch
 Revert "Evolver: QuickSettings: Bring back QS header clock styles"

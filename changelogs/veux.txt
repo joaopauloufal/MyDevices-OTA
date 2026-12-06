@@ -3,6 +3,7 @@
 - Android security patch (December 2026);
 - Added ViperFX;
 - Fixed display color issues;
+- Fixed Dirac Sound;
 - KernelSU driver enabled by default in the kernel (use BakaSU manager 4.2.0-rc3).
 
 Notable ROM changes Evolution X:

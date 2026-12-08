@@ -1,10 +1,11 @@
-* Version 12.5 changes 06/12/2026 *
+* Version 12.5 changes 08/12/2026 *
 
 - Android security patch (December 2026);
 - Added ViperFX;
 - Fixed display color issues;
 - Fixed Dirac Sound;
-- KernelSU driver enabled by default in the kernel (use BakaSU manager 4.2.0-rc3).
+- KernelSU driver enabled by default in the kernel (use BakaSU manager 4.2.0-rc3);
+- Improvements on Power HAL and CPU frequency policies.
 
 Notable ROM changes Evolution X:
 ==============================

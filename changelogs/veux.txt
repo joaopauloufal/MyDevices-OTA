@@ -1,6 +1,6 @@
-* Version 12.5 changes 15/12/2026 *
+* Version 12.5 changes 18/12/2026 *
 
-- Fix powerhint
+- Fix powerhint and SELinux Adreno driver permissions
 
 Notable ROM changes Evolution X:
 ==============================

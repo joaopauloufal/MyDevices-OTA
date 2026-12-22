@@ -1,0 +1,10 @@
+{
+  "images": [
+    {
+      "name": "LineageOS 24.0 Vanilla",
+      "details": "LineageOS 24.0 Vanilla (Android 17)",
+      "cpu_abi": "arm64-v8a",
+      "uri": "downloads.sourceforge.net/project/myevolutionxbuilds/gsi/17/system.img"
+    }
+  ]
+}
